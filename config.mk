@@ -30,13 +30,13 @@ endif
 
 
 # Control whether we want customization or not
-BOOTLEGGERS_BUILD_FONT_OVERLAYS ?= true
+BOOTLEGGERS_BUILD_FONT_OVERLAYS ?= false
 BOOTLEGGERS_USE_FONT_ENGINE ?= false
-BOOTLEGGERS_BUILD_ICON_SHAPE_OVERLAYS ?= true
-BOOTLEGGERS_BUILD_ICON_PACK_OVERLAYS ?= true
-BOOTLEGGERS_BUILD_NAVBAR_OVERLAYS ?= true
-BOOTLEGGERS_BUILD_UI_STYLE_OVERLAYS ?= true
-BOOTLEGGERS_BUILD_LOCK_CLOCK_FONT_OVERLAYS ?= true
+BOOTLEGGERS_BUILD_ICON_PACK_OVERLAYS ?= false
+BOOTLEGGERS_BUILD_NAVBAR_OVERLAYS ?= false
+BOOTLEGGERS_BUILD_UI_STYLE_OVERLAYS ?= false
+BOOTLEGGERS_BUILD_LOCK_CLOCK_FONT_OVERLAYS ?= false
+BOOTLEGGERS_UDFPS_ANIMATIONS ?= false
 
 ifeq ($(BOOTLEGGERS_BUILD_FONT_OVERLAYS),true) 
     ifeq ($(BOOTLEGGERS_USE_FONT_ENGINE),true) 
@@ -205,28 +205,6 @@ ifeq ($(BOOTLEGGERS_BUILD_FONT_OVERLAYS),true)
             FontJustSansOverlay \
             FontPunkMonoOverlay
     endif
-endif
-
-
-# Icon Shapes
-ifeq ($(BOOTLEGGERS_BUILD_ICON_SHAPE_OVERLAYS),true) 
-    PRODUCT_PACKAGES += \
-        IconShapeCloudyOverlay \
-        IconShapeCylinderOverlay \
-        IconShapeFlowerOverlay \
-        IconShapeHeartOverlay \
-        IconShapeHexagonOverlay \
-        IconShapeLeafOverlay \
-        IconShapePebbleOverlay \
-        IconShapeRiceBallsOverlay \
-        IconShapeRoundedHexagonOverlay \
-        IconShapeRoundedRectOverlay \
-        IconShapeSquareOverlay \
-        IconShapeSquircleOverlay \
-        IconShapeStretchedOverlay \
-        IconShapeTaperedRectOverlay \
-        IconShapeTeardropOverlay \
-        IconShapeVesselOverlay
 endif
 
 # Icon Packs
